@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PackageTracker.Api/PackageTracker.Api.csproj" />
+  <Project Path="PackageTracker.Core/PackageTracker.Core.csproj" />
+  <Project Path="PackageTracker.IntegrationTests/PackageTracker.IntegrationTests.csproj" />
+  <Project Path="PackageTracker.Tests/PackageTracker.Tests.csproj" />
+</Solution>

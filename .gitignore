@@ -1,0 +1,49 @@
+## --- .NET Core / VS / Rider ---
+[Bb]in/
+[Oo]bj/
+# Ignoruj foldery budowania specyficzne dla projektów
+debug/
+release/
+x64/
+x86/
+
+## --- Pliki binarne i artefakty ---
+*.exe
+*.dll
+*.pdb
+*.nupkg
+*.cache
+*.sou
+*.user
+*.userosscache
+*.sln.docstates
+
+## --- Specyficzne dla JetBrains (Rider / IntelliJ) ---
+.idea/
+*.sln.iml
+*.dispatch
+
+## --- Specyficzne dla Visual Studio ---
+.vs/
+_ReSharper.Caches/
+*.suo
+*.user
+*.userpre
+
+## --- Pakiety NuGet ---
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.assets.json
+packages/
+
+## --- Systemowe i logi ---
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+## --- Sekrety (Ważne!) ---
+.env
+.env.*
+!.env.example
